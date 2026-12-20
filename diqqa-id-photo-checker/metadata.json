@@ -1,0 +1,6 @@
+{
+  "name": "دِقّة | فاحص صور البطاقات الذكي",
+  "description": "أداة ذكية لفحص صور بطاقات الهوية والدخول بالذكاء الاصطناعي، وتجهيز الصور الصالحة بمقاس الطباعة تلقائيًا قبل إرسالها للمطبعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
