@@ -1,6 +1,6 @@
 # Mohamed Abdelbaky · Portfolio
 
-Small projects I've built with AI tools (Claude and Google AI Studio): a computer vision web app, hardware guides, a buying guide and a study manual. Computer Engineering graduate, based in Riyadh.
+Small projects I've built: a computer vision web app, hardware guides, a buying guide and a study manual. Computer Engineering graduate, based in Riyadh.
 
 [![Diqqa landing page](diqqa-id-photo-checker/screenshots/landing.jpg)](diqqa-id-photo-checker/)
 
@@ -15,4 +15,4 @@ Small projects I've built with AI tools (Claude and Google AI Studio): a compute
 
 ## How these were made
 
-Each project started from a real need: a work task, a course assignment, a PC I was building or an exam I was preparing for. I described what I wanted, an AI model drafted it, and I tested the result and asked for fixes until it worked.
+Each project started from a real need: a work task, a course assignment, a PC I was building or an exam I was preparing for. I decided what each one should do, tested it and improved it until it worked. AI tools helped in the process.
